@@ -10,7 +10,7 @@ const csp = [
   "script-src 'self'",
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src https://fonts.gstatic.com",
-  "img-src 'self' data: https://www.google.com",
+  "img-src 'self' data: https://icons.duckduckgo.com https://www.google.com https://*.gstatic.com",
   "connect-src 'self'",
   "upgrade-insecure-requests",
 ].join("; ");
