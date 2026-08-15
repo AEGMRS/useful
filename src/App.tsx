@@ -87,8 +87,9 @@ function SiteMark({ site, large = false }: { site: Site; large?: boolean }) {
         <img
           src={faviconUrl(site.domain)}
           alt=""
-          width={large ? 32 : 20}
-          height={large ? 32 : 20}
+          width={large ? 52 : 28}
+          height={large ? 52 : 28}
+          decoding="async"
           onError={() => setFailed(true)}
         />
       )}

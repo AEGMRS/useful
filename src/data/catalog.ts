@@ -810,7 +810,7 @@ export const categoryById = Object.fromEntries(
 ) as Record<CategoryId, (typeof categories)[number]>;
 
 export function faviconUrl(domain: string) {
-  return `https://icons.duckduckgo.com/ip3/${encodeURIComponent(domain)}.ico`;
+  return `https://www.google.com/s2/favicons?sz=128&domain=${encodeURIComponent(domain)}`;
 }
 
 export function matchesQuery(site: Site, query: string, extra = "") {
